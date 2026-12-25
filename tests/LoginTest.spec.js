@@ -1,20 +1,20 @@
 
 const {test, expect} = require("@playwright/test");
+import{test,expect} from"@playwright/test"
+import { Login } from "./pom/pages/login";
 
-test('logintest', async ({browser})=>
+test('login test', async ({page})=>
     {
+        await page.goto    ("https://amolujagare.com/stockmaster/");
 
-    const context= await browser.newContext();
-    const page=await context.newPage();
 
-    await page.goto("https://amolujagare.com/stockmaster/");
+    const login= this.Login(page);
 
+    
   
-   await page.locator("input[placeholder='admin@example.com']").fill('amolujagare@gmail.com');
-   
-    await page.locator('#pwField').fill('admin123');
-   
-    await page.locator("button[type='submit']").click();
+   await login.setUname('amolujagare@gmail.com');
+   await login.setPassword("admin123");
+   await login.click()
 
     
     //await expect(page.locator(".alert-error")).toHaveText("Invalid email or password. Please try again.");//msg check
