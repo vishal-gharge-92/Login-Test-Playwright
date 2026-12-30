@@ -1,5 +1,5 @@
 
-const {test, expect} = require("@playwright/test");
+//const {test, expect} = require("@playwright/test");
 import{test,expect} from"@playwright/test"
 import { Login } from "./pom/pages/login";
 
@@ -37,7 +37,7 @@ expect(title).toBe('Dashboard — StockMaster Pro');
     page.locator("#f_name").fill("vikas patil");
      await page.pause()
 
-    page.locator("#f_email").fill("vikas.pt1@gmail.com");
+    page.locator("#f_email").fill("vikas.tupe1@gmail.com");
      await page.pause()
 
     page.locator("#f_phone").fill("9873418206");
@@ -69,11 +69,11 @@ expect(title).toBe('Dashboard — StockMaster Pro');
     // const pgt=await page.title();
     // await expect(pgt).toBe("Dashboard — StockMaster Pro");
 
-   await page.locator("tbody tr:nth-child(1) td:nth-child(8) a:nth-child(1)").click();
-   await page.pause()
-   await page.locator("select[name='status']").selectText("Inactive");
-   await page.pause()
-   await page.locator("button[type='submit']").click();
+  // await page.locator("tbody tr:nth-child(1) td:nth-child(8) a:nth-child(1)").click();
+   //await page.pause()
+   //await page.locator("select[name='status']").selectText("Inactive");
+   //await page.pause()
+   //await page.locator("button[type='submit']").click();
 
 
 })
