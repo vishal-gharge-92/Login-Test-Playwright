@@ -28,43 +28,43 @@ test('login test', async ({page})=>
 expect(title).toBe('StockMaster Pro — Login');
 
 
-    page.locator("a[href='customers.php']").click();
+   await page.locator("a[href='customers.php']").click();
     
 
-    page.locator(".btn-topbar.btn-add").click();
+    await page.locator(".btn-topbar.btn-add").click();
     
 
     page.locator("#f_name").fill("vikas patil");
-     await page.pause()
+     
 
     page.locator("#f_email").fill("vikas.tupe1@gmail.com");
-     await page.pause()
+     
 
     page.locator("#f_phone").fill("9873418206");
-    await page.pause()
+    
     page.locator("#f_company").fill("TCS");
-    await  page.pause()
+    
 
     page.locator("#f_credit").fill("1.20");
-     await page.pause()
+     
 
     page.locator("input[placeholder='Pune']").fill("Delhi");
-    await page.pause()
+    
 
     page.locator("input[placeholder='India']").fill("India");
-   await page.pause()
+   
 
     page.locator("select[name='status']").selectText("Active");
-   await page.pause()
+   
 
     page.locator("input[placeholder='Street address']").fill("Near pasport office,Thane");
-    await page.pause()
+    
 
     page.locator("textarea[placeholder='Optional internal notes…']").fill('ok');
-    await page.pause()
+    
 
     page.locator("button[type='submit']").click();
-    await page.pause()
+    
 
     // const pgt=await page.title();
     // await expect(pgt).toBe("Dashboard — StockMaster Pro");
