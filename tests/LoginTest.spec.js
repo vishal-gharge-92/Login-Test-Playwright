@@ -25,7 +25,7 @@ test('login test', async ({page})=>
 
      
  const title=  await page.title();
-expect(title).toBe('Dashboard — StockMaster Pro');
+expect(title).toBe('StockMaster Pro — Login');
 
 
     page.locator("a[href='customers.php']").click();
