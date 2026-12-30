@@ -1,14 +1,14 @@
 
 //const {test, expect} = require("@playwright/test");
 import{test,expect} from"@playwright/test"
-import { Login } from "./pom/pages/login";
+import{Login} from"./pom/pages/login"
 
 test('login test', async ({page})=>
     {
-        await page.goto    ("https://amolujagare.com/stockmaster/");
+        await page.goto("https://amolujagare.com/stockmaster/");
 
 
-    const login= this.Login(page);
+    let login= new Login(page);
 
     
   
